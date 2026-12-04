@@ -109,10 +109,8 @@ license and follow any attribution or redistribution requirements. Copyright
 usually protects a work's particular code, text, and artwork rather than a
 general project idea.
 
-This repository intentionally does not include a LICENSE file yet. Choose a
-standard software license before publishing if you want others to reuse,
-modify, and redistribute the code. Without a license, default copyright rules
-apply to the code.
+The repository code is licensed under the MIT License; see `LICENSE`. The
+included sample corpus has separate terms in `data/DATA_LICENSE.md`.
 
 ## Limitations and next steps
 
